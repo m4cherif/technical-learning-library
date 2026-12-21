@@ -84,7 +84,7 @@ Contributions are reviewed against the library's scope and quality standards. Re
 
 ## License and usage
 
-© Qnum AI & Technology. All rights reserved.
+© Mohamed Cherif. All rights reserved.
 
 **No license has been granted.** This repository has no open-source or redistribution license. No permission is given to copy, redistribute, republish or modify its content, or the courses it describes, beyond what applicable law allows. Viewing the repository on GitHub does not grant any license.
 
