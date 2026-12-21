@@ -12,57 +12,57 @@ Resources on machine learning, deep learning, generative models, reinforcement l
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Math for Machine Learning](math-for-machine-learning/README.md) | 25 | Beginner (provisional) | Qnum Learning Resource |
-| [Scikit-Learn Mastery](scikit-learn-mastery/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource |
-| [Clustering Architecture & Production Systems](clustering-architecture-and-production-systems/README.md) | To be confirmed | Intermediate (provisional) | Qnum Learning Resource |
-| [Dimensionality Reduction](dimensionality-reduction/README.md) | 25 | Intermediate (provisional) | Qnum Learning Resource |
-| [Anomaly Detection](anomaly-detection/README.md) | 19 | Intermediate (provisional) | Qnum Learning Resource |
-| [XGBoost](xgboost/README.md) | 25 | Advanced (provisional) | Qnum Learning Resource |
+| [Math for Machine Learning](math-for-machine-learning/README.md) | 25 | Beginner (provisional) | Original Resource |
+| [Scikit-Learn Mastery](scikit-learn-mastery/README.md) | 26 | Intermediate (provisional) | Original Resource |
+| [Clustering Architecture & Production Systems](clustering-architecture-and-production-systems/README.md) | To be confirmed | Intermediate (provisional) | Original Resource |
+| [Dimensionality Reduction](dimensionality-reduction/README.md) | 25 | Intermediate (provisional) | Original Resource |
+| [Anomaly Detection](anomaly-detection/README.md) | 19 | Intermediate (provisional) | Original Resource |
+| [XGBoost](xgboost/README.md) | 25 | Advanced (provisional) | Original Resource |
 
 ### Deep learning
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [PyTorch Deep Learning Masterclass](pytorch-deep-learning-masterclass/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource |
-| [TensorFlow & Keras Architect](tensorflow-and-keras/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource |
-| [Transformers](transformers/README.md) | 25 | Intermediate (provisional) | Qnum Learning Resource |
-| [CNN Masterclass](cnn-masterclass/README.md) | 25 | Advanced (provisional) | Qnum Learning Resource |
-| [Deep Learning: RNNs to Mamba](deep-learning-rnns-to-mamba/README.md) | 28 | Advanced (provisional) | Qnum Learning Resource |
-| [State Space Models](state-space-models/README.md) | 25 | Advanced (provisional) | Qnum Learning Resource |
-| [Mixture of Experts](mixture-of-experts/README.md) | 19 | Advanced (provisional) | Qnum Learning Resource |
+| [PyTorch Deep Learning Masterclass](pytorch-deep-learning-masterclass/README.md) | 26 | Intermediate (provisional) | Original Resource |
+| [TensorFlow & Keras Architect](tensorflow-and-keras/README.md) | 26 | Intermediate (provisional) | Original Resource |
+| [Transformers](transformers/README.md) | 25 | Intermediate (provisional) | Original Resource |
+| [CNN Masterclass](cnn-masterclass/README.md) | 25 | Advanced (provisional) | Original Resource |
+| [Deep Learning: RNNs to Mamba](deep-learning-rnns-to-mamba/README.md) | 28 | Advanced (provisional) | Original Resource |
+| [State Space Models](state-space-models/README.md) | 25 | Advanced (provisional) | Original Resource |
+| [Mixture of Experts](mixture-of-experts/README.md) | 19 | Advanced (provisional) | Original Resource |
 
 ### Generative models
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [GANs Masterclass](gans-masterclass/README.md) | 25 | Advanced (provisional) | Qnum Learning Resource |
-| [Diffusion Architecture & Systems](diffusion-architecture-and-systems/README.md) | To be confirmed | Advanced (provisional) | Qnum Learning Resource |
+| [GANs Masterclass](gans-masterclass/README.md) | 25 | Advanced (provisional) | Original Resource |
+| [Diffusion Architecture & Systems](diffusion-architecture-and-systems/README.md) | To be confirmed | Advanced (provisional) | Original Resource |
 
 ### Reinforcement learning
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Reinforcement Learning Fundamentals](reinforcement-learning-fundamentals/README.md) | 19 | Intermediate (provisional) | Qnum Learning Resource |
-| [Advanced Reinforcement Learning](advanced-reinforcement-learning/README.md) | 20 | Advanced (provisional) | Qnum Learning Resource |
+| [Reinforcement Learning Fundamentals](reinforcement-learning-fundamentals/README.md) | 19 | Intermediate (provisional) | Original Resource |
+| [Advanced Reinforcement Learning](advanced-reinforcement-learning/README.md) | 20 | Advanced (provisional) | Original Resource |
 
 ### LLM engineering
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Prompt Engineering](prompt-engineering/README.md) | 16 | Beginner (provisional) | Qnum Learning Resource |
-| [Claude API](claude-api/README.md) | 20 | Beginner (provisional) | Qnum Learning Resource |
-| [Embeddings & Vector Search](embeddings-and-vector-search/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource |
-| [Evals & LLM Testing](evals-and-llm-testing/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource |
-| [Token & Agent Optimization](token-and-agent-optimization/README.md) | 14 | Intermediate (provisional) | Qnum Learning Resource |
-| [Production RAG Mastery](production-rag-mastery/README.md) | 26 | Advanced (provisional) | Qnum Learning Resource |
-| [LLM Fine-Tuning & Alignment](llm-fine-tuning-and-alignment/README.md) | 28 | Advanced (provisional) | Qnum Learning Resource |
-| [Audio AI & Voice Agents](audio-ai-and-voice-agents/README.md) | 12 | Advanced (provisional) | Qnum Learning Resource |
+| [Prompt Engineering](prompt-engineering/README.md) | 16 | Beginner (provisional) | Original Resource |
+| [Claude API](claude-api/README.md) | 20 | Beginner (provisional) | Original Resource |
+| [Embeddings & Vector Search](embeddings-and-vector-search/README.md) | 20 | Intermediate (provisional) | Original Resource |
+| [Evals & LLM Testing](evals-and-llm-testing/README.md) | 20 | Intermediate (provisional) | Original Resource |
+| [Token & Agent Optimization](token-and-agent-optimization/README.md) | 14 | Intermediate (provisional) | Original Resource |
+| [Production RAG Mastery](production-rag-mastery/README.md) | 26 | Advanced (provisional) | Original Resource |
+| [LLM Fine-Tuning & Alignment](llm-fine-tuning-and-alignment/README.md) | 28 | Advanced (provisional) | Original Resource |
+| [Audio AI & Voice Agents](audio-ai-and-voice-agents/README.md) | 12 | Advanced (provisional) | Original Resource |
 
 ### MLOps
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Production MLOps & LLMOps](production-mlops-and-llmops/README.md) | 25 | Advanced (provisional) | Qnum Learning Resource |
+| [Production MLOps & LLMOps](production-mlops-and-llmops/README.md) | 25 | Advanced (provisional) | Original Resource |
 
 ## Related resources in other categories
 

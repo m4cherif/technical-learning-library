@@ -12,27 +12,27 @@ Resources on the Python language and its data ecosystem, JavaScript and TypeScri
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Python Fundamentals](python-fundamentals/README.md) | 25 | Beginner (provisional) | Qnum Learning Resource |
-| [Python OOP Masterclass](python-oop-masterclass/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource |
-| [NumPy](numpy/README.md) | 25 | Intermediate (provisional) | Qnum Learning Resource |
-| [Pandas](pandas/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource |
-| [Data Visualization](data-visualization/README.md) | 25 | Intermediate (provisional) | Qnum Learning Resource |
-| [FastAPI Masterclass](fastapi-masterclass/README.md) | 12 | Advanced (provisional) | Qnum Learning Resource |
-| [Python for DevOps & SRE](python-for-devops-and-sre/README.md) | 25 | Advanced (provisional) | Qnum Learning Resource |
+| [Python Fundamentals](python-fundamentals/README.md) | 25 | Beginner (provisional) | Original Resource |
+| [Python OOP Masterclass](python-oop-masterclass/README.md) | 26 | Intermediate (provisional) | Original Resource |
+| [NumPy](numpy/README.md) | 25 | Intermediate (provisional) | Original Resource |
+| [Pandas](pandas/README.md) | 26 | Intermediate (provisional) | Original Resource |
+| [Data Visualization](data-visualization/README.md) | 25 | Intermediate (provisional) | Original Resource |
+| [FastAPI Masterclass](fastapi-masterclass/README.md) | 12 | Advanced (provisional) | Original Resource |
+| [Python for DevOps & SRE](python-for-devops-and-sre/README.md) | 25 | Advanced (provisional) | Original Resource |
 
 ### JavaScript and TypeScript
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [TypeScript](typescript/README.md) | 22 | Intermediate (provisional) | Qnum Learning Resource |
-| [JavaScript Engine & Systems](javascript-engine-and-systems/README.md) | 26 | Advanced (provisional) | Qnum Learning Resource |
+| [TypeScript](typescript/README.md) | 22 | Intermediate (provisional) | Original Resource |
+| [JavaScript Engine & Systems](javascript-engine-and-systems/README.md) | 26 | Advanced (provisional) | Original Resource |
 
 ### Shell and tooling
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Bash & Shell Scripting](bash-and-shell-scripting/README.md) | 16 | Intermediate (provisional) | Qnum Learning Resource |
-| [Regex Mastery](regex-mastery/README.md) | 12 | Intermediate (provisional) | Qnum Learning Resource |
+| [Bash & Shell Scripting](bash-and-shell-scripting/README.md) | 16 | Intermediate (provisional) | Original Resource |
+| [Regex Mastery](regex-mastery/README.md) | 12 | Intermediate (provisional) | Original Resource |
 
 ## Related resources in other categories
 

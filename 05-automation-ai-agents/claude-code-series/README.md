@@ -2,7 +2,7 @@
 
 [Library home](../../README.md) · [Automation & AI Agents](../README.md) · [Catalog](../../CATALOG.md)
 
-A five-course Qnum learning sequence on agentic software development with Claude Code. Each course builds on the ones before it, ending with a capstone that combines the whole series.
+A five-course learning sequence on agentic software development with Claude Code. Each course builds on the ones before it, ending with a capstone that combines the whole series.
 
 ## Recommended order
 

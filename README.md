@@ -1,12 +1,8 @@
-<p align="center">
-  <img src="assets/brand/qnum-banner.jpeg" alt="Qnum: Engineering Intelligence. Building Possibilities." width="100%">
-</p>
+# Technical Learning Library
 
-# Qnum Learning Library
+**A personal technical learning library by Mohamed Cherif.**
 
-**The official technical knowledge library of Qnum AI & Technology.**
-
-Qnum AI & Technology is an AI and technology company focused on artificial intelligence, machine learning, software engineering, and technology development. The Qnum Learning Library is our structured, openly browsable index of technical learning resources, organized by discipline and maintained to a consistent documentation standard.
+The Technical Learning Library is a structured, openly browsable index of technical learning resources, organized by discipline and maintained to a consistent documentation standard.
 
 ---
 
@@ -22,7 +18,7 @@ Qnum AI & Technology is an AI and technology company focused on artificial intel
 
 ## About the library
 
-The library brings Qnum's technical learning materials together in one place. Each resource has a dedicated page describing its scope, format, prerequisites and curriculum, with a link to where the full material is available.
+The library brings these technical learning materials together in one place. Each resource has a dedicated page describing its scope, format, prerequisites and curriculum, with a link to where the full material is available.
 
 The library is intentionally limited to technical disciplines. Its scope and editorial rules are defined in the [Content & Documentation Policy](CONTENT_POLICY.md).
 
@@ -55,7 +51,7 @@ The first course assumes familiarity with Git and GitHub. [The Git & GitHub Mast
 ## How the library is organized
 
 ```text
-qnum-learning-library/
+technical-learning-library/
 ├── README.md                    Library home (this page)
 ├── CATALOG.md                   Complete course inventory
 ├── CONTENT_POLICY.md            Scope, sourcing and documentation rules
@@ -67,7 +63,7 @@ qnum-learning-library/
 ├── 05-automation-ai-agents/
 ├── 06-technical-guides/
 ├── templates/                   Templates for new entries
-└── assets/brand/                Qnum brand assets
+└── assets/brand/                Image assets
 ```
 
 Each category folder contains a `README.md` overview and one folder per resource. Each resource folder contains a `README.md` describing the resource and, where rights allow, companion materials.
@@ -78,7 +74,7 @@ Every resource page states its source:
 
 | Label | Meaning |
 | --- | --- |
-| **Qnum Learning Resource** | Published by Qnum through its official channels. This label does not assert legal ownership or rights. |
+| **Original Resource** | Published by Mohamed Cherif through official channels. This label does not assert legal ownership or rights. |
 | **External Reference** | Third-party material that is linked, never copied. Credit goes to the original author. |
 
 Difficulty levels (**Beginner**, **Intermediate**, **Advanced**) are defined in the [Content & Documentation Policy](CONTENT_POLICY.md#difficulty-levels). Levels marked *(provisional)* are pending editorial review and may change.
@@ -93,12 +89,12 @@ Contributions are reviewed against the library's scope and quality standards. Re
 
 **No license has been granted.** This repository has no open-source or redistribution license. No permission is given to copy, redistribute, republish or modify its content, or the courses it describes, beyond what applicable law allows. Viewing the repository on GitHub does not grant any license.
 
-Full courses are distributed separately through the Qnum Gumroad store and are subject to that platform's terms of access.
+Full courses are distributed separately through Gumroad and are subject to that platform's terms of access.
 
 Third-party product names mentioned in this library, such as Claude, Supabase, FastAPI, n8n, Zapier, Git and GitHub, are trademarks of their respective owners. Their use here is descriptive only.
 
 ---
 
-**Qnum AI & Technology** · Engineering Intelligence. Building Possibilities.
+**Technical Learning Library** · A personal project by Mohamed Cherif
 
-[GitHub organization](https://github.com/Qnum-AI-Technology) · [Qnum on Gumroad](https://qnum.gumroad.com/)
+[GitHub](https://github.com/m4cherif) · [Courses on Gumroad](https://qnum.gumroad.com/)

@@ -10,7 +10,7 @@ Resources on responsible AI, AI risk management, safety practices, and regulatio
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [AI Governance](ai-governance/README.md) | 25 | Beginner (provisional) | Qnum Learning Resource |
+| [AI Governance](ai-governance/README.md) | 25 | Beginner (provisional) | Original Resource |
 
 ## Related resources in other categories
 

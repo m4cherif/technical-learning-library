@@ -5,7 +5,7 @@
 | Field | Details |
 | --- | --- |
 | Category | [AI & Machine Learning](../README.md) |
-| Source | Qnum Learning Resource |
+| Source | Original Resource |
 | Format | Interactive course |
 | Modules | 25 |
 | Level | Advanced (provisional) |
@@ -48,7 +48,7 @@ Module titles as published in the course listing.
 
 ## Materials in this repository
 
-No course files are hosted here. The full course is distributed through the Qnum Gumroad store.
+No course files are hosted here. The full course is distributed through Gumroad.
 
 Companion resources, such as code samples, errata and supplementary notes, may be added to this folder once redistribution rights are confirmed. See the [Content & Documentation Policy](../../CONTENT_POLICY.md).
 

@@ -1,8 +1,8 @@
-# Contributing to the Qnum Learning Library
+# Contributing to the Technical Learning Library
 
 [Library home](README.md) · [Content & Documentation Policy](CONTENT_POLICY.md) · [Catalog](CATALOG.md)
 
-Thank you for helping improve the Qnum Learning Library. This guide explains what we accept and how to submit changes.
+Thank you for helping improve the Technical Learning Library. This guide explains what we accept and how to submit changes.
 
 ## Before you start
 
@@ -14,7 +14,7 @@ Thank you for helping improve the Qnum Learning Library. This guide explains wha
 
 - New entries for technical resources within the six library categories
 - Corrections to existing entries, such as titles, links, module lists or prerequisites
-- Companion materials, such as code samples or errata, that a maintainer has confirmed Qnum holds the rights to publish
+- Companion materials, such as code samples or errata, for which a maintainer has confirmed the rights to publish
 - Documentation, navigation and formatting improvements
 
 ## What we do not accept
@@ -36,7 +36,7 @@ Thank you for helping improve the Qnum Learning Library. This guide explains wha
 ## Pull request checklist
 
 - [ ] The resource falls within the library scope and is not excluded
-- [ ] The source label (**Qnum Learning Resource** or **External Reference**) is correct
+- [ ] The source label (**Original Resource** or **External Reference**) is correct
 - [ ] No copyrighted third-party material is included
 - [ ] No course files are uploaded without approved redistribution rights
 - [ ] All statements are accurate and verifiable
@@ -68,7 +68,7 @@ Fix Gumroad link for Production RAG Mastery
 
 ## Review
 
-A Qnum maintainer reviews every pull request. Maintainers may request changes, adjust placement, or decline contributions that do not meet the policy.
+The maintainer reviews every pull request and may request changes, adjust placement, or decline contributions that do not meet the policy.
 
 ---
 

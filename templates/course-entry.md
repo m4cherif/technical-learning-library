@@ -12,7 +12,7 @@ Delete this comment block before committing.
 | Field | Details |
 | --- | --- |
 | Category | [<Category name>](../README.md) |
-| Source | <Qnum Learning Resource \| External Reference> |
+| Source | <Original Resource \| External Reference> |
 | Author | <original author or organization \| To be confirmed> |
 | Format | <Interactive course \| Guide \| Video series \| Documentation \| ...> |
 | Modules | <number \| To be confirmed> |

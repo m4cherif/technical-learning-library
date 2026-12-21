@@ -6,7 +6,7 @@
 | --- | --- |
 | Category | [Automation & AI Agents](../../README.md) |
 | Series | [Claude Code series](../README.md), course 5 of 5 |
-| Source | Qnum Learning Resource |
+| Source | Original Resource |
 | Format | Interactive course with quizzes |
 | Modules | 7 |
 | Level | Advanced (provisional) |
@@ -31,7 +31,7 @@ Module titles as published in the course listing.
 
 ## Materials in this repository
 
-No course files are hosted here. The full course is distributed through the Qnum Gumroad store.
+No course files are hosted here. The full course is distributed through Gumroad.
 
 Companion resources, such as code samples, errata and supplementary notes, may be added to this folder once redistribution rights are confirmed. See the [Content & Documentation Policy](../../../CONTENT_POLICY.md).
 

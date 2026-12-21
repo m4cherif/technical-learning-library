@@ -2,7 +2,7 @@
 
 [Library home](README.md) · [Catalog](CATALOG.md) · [Contributing](CONTRIBUTING.md)
 
-This policy defines what belongs in the Qnum Learning Library, how resources are sourced and labelled, and how documentation is written. Every addition must comply with it.
+This policy defines what belongs in the Technical Learning Library, how resources are sourced and labelled, and how documentation is written. Every addition must comply with it.
 
 ## Contents
 
@@ -20,7 +20,7 @@ This policy defines what belongs in the Qnum Learning Library, how resources are
 
 ## 1. Purpose
 
-The Qnum Learning Library is the official technical knowledge initiative of Qnum AI & Technology. It documents and organizes technical learning resources in a consistent, verifiable form. It is not a storefront. Pricing and promotional content do not belong here.
+The Technical Learning Library is a personal project by Mohamed Cherif. It documents and organizes technical learning resources in a consistent, verifiable form. It is not a storefront. Pricing and promotional content do not belong here.
 
 ## 2. Scope
 
@@ -35,11 +35,11 @@ The library contains exactly six categories:
 | Automation & AI Agents | Workflow automation platforms, AI agents, agentic coding tools, tool integration protocols |
 | Technical Guides | Practical how-to guides, environment setup, reference sheets, troubleshooting |
 
-New categories require approval from Qnum maintainers and an update to this policy.
+New categories require approval from the maintainer and an update to this policy.
 
 ## 3. Exclusions
 
-The following must not be added to this repository or any repository in the Qnum AI & Technology GitHub organization:
+The following must not be added to this repository:
 
 - Business, entrepreneurship or strategy courses
 - Management or administrative courses
@@ -55,12 +55,12 @@ Every resource page must state one of these source labels:
 
 | Label | Definition | Requirements |
 | --- | --- | --- |
-| **Qnum Learning Resource** | Published by Qnum through its official channels, such as the Qnum Gumroad store | Link to the official Qnum distribution page |
+| **Original Resource** | Published by Mohamed Cherif through official channels, such as Gumroad | Link to the official distribution page |
 | **External Reference** | Created and published by a third party | Link to the official source; credit the author; never copy content |
 
-The **Qnum Learning Resource** label describes where a resource is published. It is not a statement of legal ownership, authorship or rights. A label asserting ownership may be introduced only after ownership and rights have been formally confirmed, and only with an update to this policy.
+The **Original Resource** label describes where a resource is published. It is not a statement of legal ownership, authorship or rights. A label asserting ownership may be introduced only after ownership and rights have been formally confirmed, and only with an update to this policy.
 
-External references are listed in a clearly separated **External references** section on category pages. They are never presented as Qnum material.
+External references are listed in a clearly separated **External references** section on category pages. They are never presented as original material.
 
 ## 5. Copyright and redistribution
 
@@ -68,7 +68,7 @@ External references are listed in a clearly separated **External references** se
 - **Never copy third-party course materials**, including text, slides, videos, code or exercises, into this repository.
 - **Do not upload complete course files.** Course pages link to the official distribution page instead. This applies until ownership, rights and distribution terms have been confirmed in writing.
 - Short factual descriptions, such as titles, module names and topic lists, may be used to describe a resource.
-- Companion materials, such as code samples, errata and supplementary notes, may be added only after a maintainer confirms that Qnum holds the rights to publish them.
+- Companion materials, such as code samples, errata and supplementary notes, may be added only after a maintainer confirms the rights to publish them.
 - Archives and bundled course downloads are blocked by `.gitignore` to prevent accidental uploads.
 
 ## 6. Accuracy
@@ -112,7 +112,7 @@ Third-party product and company names are trademarks of their respective owners.
 
 ## 10. Review and maintenance
 
-- All changes are made through pull requests and reviewed by a Qnum maintainer.
+- All changes are made through pull requests and reviewed by the maintainer.
 - [CATALOG.md](CATALOG.md) is the single inventory of resources. Category pages and resource pages must stay consistent with it.
 - When a course is renamed, retired or moved on its distribution platform, update the catalog, category page and resource page in the same pull request.
 - Broken links are treated as defects.
