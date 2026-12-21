@@ -62,8 +62,7 @@ technical-learning-library/
 ├── 04-ai-governance/
 ├── 05-automation-ai-agents/
 ├── 06-technical-guides/
-├── templates/                   Templates for new entries
-└── assets/brand/                Image assets
+└── templates/                   Templates for new entries
 ```
 
 Each category folder contains a `README.md` overview and one folder per resource. Each resource folder contains a `README.md` describing the resource and, where rights allow, companion materials.
